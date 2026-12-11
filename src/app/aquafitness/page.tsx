@@ -64,7 +64,7 @@ export default function AquafitnessPage() {
         </div>
 
         {/* --- PROGRAMAS Y VÍDEO --- */}
-        <div className={styles.caption}>
+        {/* <div className={styles.caption}>
           <section id="training_program" className={styles.trainingProgram}>
             <h2 className={styles.subTitle}>JOIN NOW THE AQUA CHALLENGE SUMMER 2026:</h2>
             <ul className={styles.list}>
@@ -105,7 +105,7 @@ export default function AquafitnessPage() {
               allowFullScreen
             ></iframe>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

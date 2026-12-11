@@ -3,8 +3,14 @@
 import React from "react";
 import BookingCalendar from '@/components/BookingCalendar';
 import styles from './BrisbaneCityCouncil.module.css'; // Ajusta la ruta si es necesario
+import { notFound } from 'next/navigation';
 
 export default function BrisbaneCityCouncil() {
+  const isDisabled = true; // o una variable de entorno / feature flag
+  
+    if (isDisabled) {
+      notFound();
+    }
   return (
     <section id="services" className={styles.section}>
       <div className={styles.cardSingle}>

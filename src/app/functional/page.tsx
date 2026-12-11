@@ -57,15 +57,14 @@ export default function Functional() {
             <ul className={styles.list}>
               <li><strong>Premium group:</strong> Only 8 spots available.</li>
               <li><strong>Structure:</strong> Live online workouts for accountability.</li>
-              <li><strong>Duration:</strong> 10 Weeks program ($550).</li>
-              <li><strong>Sessions:</strong> 3 fitness live sessions per week (60 min).</li>
-              <li><strong>Schedule:</strong> Mon, Tue, Fri 6.15am / 1.30pm (Brisbane time).</li>
-              <li><strong>Bonuses:</strong> Access to recorded materials & extra group swimming lessons.</li>
-              <li><strong>Try for free:</strong> First week for free! (Contact me now).</li>
+              <li><strong>Duration:</strong> 10 Weeks program (275€).</li>
+              <li><strong>Sessions:</strong> 2 fitness live sessions per week (50 min).</li>
+              <li><strong>Schedule:</strong>Tue, Thu, 9.00am Spain time.</li>
+              <li><strong>Bonuses:</strong> Access to recorded materials.</li>
             </ul>
             
             <p className={styles.ptNote}>
-              <em>Personal training also available in Toowong, CBD and West End. Tailored to your needs.</em>
+              <em>Personal training also available in Madrid. Tailored to your needs.</em>
             </p>
 
             <form action="https://canva.link/hiohvgr8naoxz52" target="_blank" className={styles.formAction}>

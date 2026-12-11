@@ -18,7 +18,7 @@ export default function Swimming() {
             
             <h2 className={styles.subTitle}>Who it's for</h2>
             <ul className={styles.list}>
-              <li>Do you think It is too late to learn new skills, and enjoy Australian treasures around the water?</li>
+              <li>Do you think it is too late to learn new skills, and enjoy treasures around the water?</li>
               <li>You learnt to swim as a child but can't remember much how to perform?</li>
               <li>Are afraid of water or just feel nervous when you have to breath under the water?</li>
               <li>You come from a non aquatic background and feel that nobody understands your needs and your starting point?</li>
@@ -28,14 +28,14 @@ export default function Swimming() {
             
             <h2 className={styles.subTitle}>What it is:</h2>
             <p className={styles.paragraph}>
-              Our <strong>adults swimming lessons</strong> in Brisbane is a tailored swimming program for all levels and ages adults who want to swim with confidence, improve technique, build endurance, or return to the water after a break. Includes stroke correction, breath control, drills & pacing.
+              Our <strong>adults swimming lessons</strong> in Madrid is a tailored swimming program for all levels and ages adults who want to swim with confidence, improve technique, build endurance, or return to the water after a break. Includes stroke correction, breath control, drills & pacing.
             </p>
             <p className={styles.paragraph}>
-              We use video recording as a tool to enhance your learning experience when needed, providing personalized feedback to improve your technique. My lessons are designed to help you achieve your goals in a supportive, inclusive and encouraging environment (I´ll get in the water with you if needed).
+              We use video recording as a tool to enhance your learning experience when needed, providing personalised feedback to improve your technique. My lessons are designed to help you achieve your goals in a supportive, inclusive and encouraging environment (I´ll get in the water with you if needed).
             </p>
             <p className={styles.paragraph}>Spanish and English options.</p>
             
-            <h2 className={styles.subTitle}>What results you’ll get:</h2>
+            <h2 className={styles.subTitle}>What results you'll get:</h2>
             <ul className={styles.list}>
               <li>More efficient swimming strokes: less drag, use energy better.</li>
               <li>Increased stamina and ability to swim continuous laps</li>
@@ -58,11 +58,11 @@ export default function Swimming() {
             
             <h2 className={styles.subTitle}>PRIVATE SWIMMING LESSONS</h2>
             <ul className={styles.list}>
-              <li>Musgrave Park Pool (West End) and QUT Kelvin Grove Campus, Brisbane.</li>
+              <li>Madrid</li>
               <li>Adults Beginners - Intermediate - advanced - triathletes level.</li>
               {/* <li>10 Weeks program.</li> */}
               <li>45 - 60min private sessions.</li>
-              <li>$85 - $105 per session</li>
+              <li>45€ - 55€ per session</li>
               <li>Budget option: sharing lessons. Bring a friend or I'll find your buddie</li>
               <li>Reschedule within 24h notice.</li>
               <li>Discounts with local partners.</li>

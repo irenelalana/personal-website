@@ -1,5 +1,6 @@
 import React from "react";
 import styles from "./partners.module.css";
+import { notFound } from 'next/navigation';
 
 // --- DATOS DE VENUES ---
 const VENUES_DATA = [
@@ -103,7 +104,13 @@ const PARTNERS_DATA = [
 ];
 
 export default function PartnersPage(): React.JSX.Element {
+  const isDisabled = true; // o una variable de entorno / feature flag
+  
+    if (isDisabled) {
+      notFound();
+    }
   return (
+
     <section id="partners-modern" className={styles.pageContainer}>
       
       {/* --- SECCIÓN VENUES --- */}

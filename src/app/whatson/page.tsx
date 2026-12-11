@@ -1,8 +1,15 @@
 import Image from "next/image";
 import React from "react";
 import styles from "./whatson.module.css";
+import { notFound } from 'next/navigation';
 
 export default function WhatsOnPage() {
+  const isDisabled = true; // o una variable de entorno / feature flag
+
+  if (isDisabled) {
+    notFound();
+  }
+  
   return (
     <main className={styles.container}>
       <section id="whatson">

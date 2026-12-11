@@ -24,15 +24,15 @@ const NavMenu = () => {
         <Link href="/about" onClick={() => setOpen(false)}>
           About Me
         </Link>
-        <Link href="/whatson" onClick={() => setOpen(false)}>
+        {/* <Link href="/whatson" onClick={() => setOpen(false)}>
           What's on
-        </Link>
+        </Link> */}
         <Link href="/faq" onClick={() => setOpen(false)}>
           FAQ
         </Link>
-        <Link href="/partners" onClick={() => setOpen(false)}>
-          Venues & Partners
-        </Link>
+        { <Link href="/activate-brisbane" onClick={() => setOpen(false)}>
+          Activate Brisbane
+        </Link> }
         <Link href="/blog" onClick={() => setOpen(false)}>
           Blog
         </Link>
