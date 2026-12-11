@@ -120,7 +120,7 @@ export default function SmartStrokes() {
             <div className={styles.planCard}>
               <div className={styles.planCardHeader}>
                 <h2>The "Insight"</h2>
-                <div className={styles.priceTag}>AUD 179</div>
+                <div className={styles.priceTag}>99€</div>
               </div>
               <div className={styles.planCardBody}>
                 <p className={styles.planSummary}>One-off expert assessment.</p>
@@ -140,7 +140,7 @@ export default function SmartStrokes() {
             <div className={`${styles.planCard} ${styles.recommended}`}>
               <div className={styles.planCardHeader}>
                 <h2>"Progression"</h2>
-                <div className={styles.priceTag}>AUD 349</div>
+                <div className={styles.priceTag}>199€</div>
               </div>
               <div className={styles.planCardBody}>
                 <p className={styles.planSummary}>Ongoing coaching & accountability.</p>
@@ -160,7 +160,7 @@ export default function SmartStrokes() {
             <div className={styles.planCard}>
               <div className={styles.planCardHeader}>
                 <h2>"Immersion"</h2>
-                <div className={styles.priceTag}>AUD 649</div>
+                <div className={styles.priceTag}>299€</div>
               </div>
               <div className={styles.planCardBody}>
                 <p className={styles.planSummary}>The Premium Experience.</p>
