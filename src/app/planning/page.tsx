@@ -35,7 +35,7 @@ export default function Planning() {
           <div className={styles.planCard}>
             <div className={styles.planCardHeader}>
               <h2>10 Weeks Personal Plan</h2>
-              <div className={styles.priceTag}>$350</div>
+              <div className={styles.priceTag}>150€</div>
             </div>
             
             <div className={styles.planCardBody}>
