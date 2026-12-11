@@ -178,12 +178,12 @@ export default function ActivateBrisbanePage() {
             </p>
           </div>
           
-          <div className="cta-container">
+          {/* <div className="cta-container">
             <button className="cta-button pulse" onClick={scrollToForm}>
               Tickets Available!
             </button>
           </div>
-        </div>
+        </div> */}
       </section>
 
       {/* --- COUNTDOWN --- */}
@@ -280,11 +280,11 @@ export default function ActivateBrisbanePage() {
         <div className="mobile-inclusions">
           <img src="/images/ticket-inclusions-mobile.png" alt="Ticket Inclusions" style={{maxWidth: "100%"}} />
         </div>
-        <div className="cta-container" style={{marginTop: '30px'}}>
+        {/* <div className="cta-container" style={{marginTop: '30px'}}>
             <button className="cta-button" onClick={scrollToForm}>
               Purchase Your Ticket Now
             </button>
-        </div>
+        </div> */}
       </section>
 
       {/* --- EVENT AGENDAS (NUEVA SECCIÓN RECOMENDADA) --- */}
