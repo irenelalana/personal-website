@@ -54,9 +54,9 @@ const Home: React.FC = () => {
           <a href="/corporate_events">
             <img src="/images/Corporate_wellness_program.png" alt="Corporate Wellness" />
           </a>
-          <a href="/brisbane_city_council">
+          {/* <a href="/brisbane_city_council">
             <img src="/images/Aquafitness_program.png" alt="Aquafitness Program" />
-          </a>
+          </a> */}
         </div>
 
         {/* SECCIÓN FLUID X */}
