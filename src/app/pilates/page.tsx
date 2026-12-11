@@ -64,14 +64,14 @@ export default function Pilates() {
               <h3>10-Week Personalised Plan</h3>
               <ul>
                 <li>45-60 minute tailored sessions</li>
-                <li>Investment: $665 - $825</li>
+                <li>Investment: 320€ - 460€</li>
                 <li>Includes Welcome Package</li>
                 <li>Budget option: Sharing lessons available</li>
                 <li><strong>Try your first session for free!</strong></li>
               </ul>
             </div>
 
-            <div className={`${styles.priceCard} ${styles.onlineHighlight}`}>
+            {/* <div className={`${styles.priceCard} ${styles.onlineHighlight}`}>
               <h3>Online Smart Pilates</h3>
               <ul>
                 <li><strong>Tuesday morning group: 6:15 am</strong></li>
@@ -80,7 +80,7 @@ export default function Pilates() {
                 <li>Live expert supervision online</li>
                 <li>Discounts with our local partners included</li>
               </ul>
-            </div>
+            </div> */}
 
           </div>
         </section>
