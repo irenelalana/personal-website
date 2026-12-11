@@ -182,8 +182,8 @@ export default function ActivateBrisbanePage() {
             <button className="cta-button pulse" onClick={scrollToForm}>
               Tickets Available!
             </button>
-          </div>
-        </div> */}
+          </div> */}
+        </div>
       </section>
 
       {/* --- COUNTDOWN --- */}
